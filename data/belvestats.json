@@ -1,1 +1,240 @@
-{"app":"belvestats","schemaVersion":1,"players":[],"matches":[],"seasons":[],"lineups":[],"awards":[]}
+{
+  "app": "belvestats",
+  "schemaVersion": 1,
+  "meta": {
+    "createdAt": "2026-12-11T14:13:24.365Z",
+    "updatedAt": "2026-12-11T14:32:37.213Z",
+    "lastExportAt": null
+  },
+  "settings": {
+    "minApps": 3,
+    "backupReminderDays": 14,
+    "defaultFormat": 5
+  },
+  "players": [
+    {
+      "createdAt": "2026-12-11T14:25:24.962Z",
+      "demo": false,
+      "id": "p_mxj2vqw2itwvfy",
+      "firstName": "Federico",
+      "lastName": "Portaluri",
+      "nickname": "Porta",
+      "number": null,
+      "role": "DIF",
+      "rating": null,
+      "photo": null
+    },
+    {
+      "createdAt": "2026-12-11T14:25:48.951Z",
+      "demo": false,
+      "id": "p_mxj2w9efxv1rdq",
+      "firstName": "Federico",
+      "lastName": "Adorno",
+      "nickname": "Chico",
+      "number": null,
+      "role": "DIF",
+      "rating": 99,
+      "photo": null
+    },
+    {
+      "createdAt": "2026-12-11T14:26:06.278Z",
+      "demo": false,
+      "id": "p_mxj2wmrqy357mn",
+      "firstName": "Marco",
+      "lastName": "Rizzo",
+      "nickname": "Capitano",
+      "number": null,
+      "role": "ATT",
+      "rating": null,
+      "photo": null
+    },
+    {
+      "createdAt": "2026-12-11T14:26:27.613Z",
+      "demo": false,
+      "id": "p_mxj2x38doxg4l5",
+      "firstName": "Roberto",
+      "lastName": "Rizzi",
+      "nickname": "Roberto",
+      "number": null,
+      "role": "CEN",
+      "rating": null,
+      "photo": null
+    },
+    {
+      "createdAt": "2026-12-11T14:26:49.831Z",
+      "demo": false,
+      "id": "p_mxj2xkdjreis8r",
+      "firstName": "Francesco",
+      "lastName": "Cofano",
+      "nickname": "Ciccio",
+      "number": 21,
+      "role": "CEN",
+      "rating": null,
+      "photo": null
+    },
+    {
+      "createdAt": "2026-12-11T14:27:09.861Z",
+      "demo": false,
+      "id": "p_mxj2xztxddijb2",
+      "firstName": "Giuseppe",
+      "lastName": "Sarcinella",
+      "nickname": "Giuse",
+      "number": null,
+      "role": "ATT",
+      "rating": null,
+      "photo": null
+    },
+    {
+      "createdAt": "2026-12-11T14:27:27.078Z",
+      "demo": false,
+      "id": "p_mxj2yd46iu6nz2",
+      "firstName": "Mattia",
+      "lastName": "Guarini",
+      "nickname": "Guarini",
+      "number": null,
+      "role": "CEN",
+      "rating": null,
+      "photo": null
+    },
+    {
+      "createdAt": "2026-12-11T14:27:52.046Z",
+      "demo": false,
+      "id": "p_mxj2ywdqu2k807",
+      "firstName": "Angelo",
+      "lastName": "Scheda",
+      "nickname": "Gelinho",
+      "number": 8,
+      "role": "DIF",
+      "rating": null,
+      "photo": null
+    },
+    {
+      "createdAt": "2026-12-11T14:28:02.759Z",
+      "demo": false,
+      "id": "p_mxj2z4nbk29gzi",
+      "firstName": "Alex",
+      "lastName": "Zaccaro",
+      "nickname": "Alex",
+      "number": null,
+      "role": "DIF",
+      "rating": null,
+      "photo": null
+    },
+    {
+      "createdAt": "2026-12-11T14:28:16.212Z",
+      "demo": false,
+      "id": "p_mxj2zf10r35lz3",
+      "firstName": "Simone",
+      "lastName": "Dell'anna",
+      "nickname": "Simo",
+      "number": null,
+      "role": "DIF",
+      "rating": null,
+      "photo": null
+    },
+    {
+      "createdAt": "2026-12-11T14:28:44.028Z",
+      "demo": false,
+      "id": "p_mxj300hoihprek",
+      "firstName": "Andrea",
+      "lastName": "Flore",
+      "nickname": "Andrea",
+      "number": null,
+      "role": "ATT",
+      "rating": null,
+      "photo": null
+    }
+  ],
+  "seasons": [],
+  "matches": [
+    {
+      "id": "m_mxj350f11lykct",
+      "date": "2026-11-27",
+      "name": "Compleanno di Ciccio",
+      "notes": "Sant'anna",
+      "seasonId": null,
+      "format": 6,
+      "scoreA": 8,
+      "scoreB": 13,
+      "teamA": {
+        "name": "Squadra Bianca",
+        "ownGoals": 1,
+        "players": [
+          {
+            "kind": "p",
+            "id": "p_mxj2w9efxv1rdq",
+            "goals": 1
+          },
+          {
+            "kind": "p",
+            "id": "p_mxj2vqw2itwvfy",
+            "goals": 2
+          },
+          {
+            "kind": "p",
+            "id": "p_mxj2xkdjreis8r",
+            "goals": 2
+          },
+          {
+            "kind": "p",
+            "id": "p_mxj2yd46iu6nz2",
+            "goals": 1
+          },
+          {
+            "kind": "p",
+            "id": "p_mxj2ywdqu2k807",
+            "goals": 0
+          },
+          {
+            "kind": "p",
+            "id": "p_mxj2zf10r35lz3",
+            "goals": 1
+          }
+        ]
+      },
+      "teamB": {
+        "name": "Squadra nera",
+        "ownGoals": 1,
+        "players": [
+          {
+            "kind": "p",
+            "id": "p_mxj2z4nbk29gzi",
+            "goals": 1
+          },
+          {
+            "kind": "p",
+            "id": "p_mxj300hoihprek",
+            "goals": 2
+          },
+          {
+            "kind": "p",
+            "id": "p_mxj2xztxddijb2",
+            "goals": 1
+          },
+          {
+            "kind": "p",
+            "id": "p_mxj2wmrqy357mn",
+            "goals": 3
+          },
+          {
+            "kind": "p",
+            "id": "p_mxj2x38doxg4l5",
+            "goals": 1
+          },
+          {
+            "kind": "g",
+            "gid": "g_mxj32e1sy3rblm",
+            "name": "Leo (cognato Ciccio)",
+            "goals": 4
+          }
+        ]
+      },
+      "createdAt": "2026-12-11T14:32:37.213Z",
+      "updatedAt": "2026-12-11T14:32:37.213Z",
+      "demo": false
+    }
+  ],
+  "lineups": [],
+  "awards": [],
+  "exportedAt": "2026-12-11T14:35:26.898Z"
+}
