@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#060807">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="Belvestats — l'archivio ufficiale delle partite al campetto Belvedere.">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <title>Belvestats</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css?v=1.0.0">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar" id="sidebar" aria-label="Navigazione principale"></aside>
+
+    <div class="main-wrap">
+      <header class="topbar" id="topbar"></header>
+      <div id="banner-root"></div>
+      <main id="view" class="view" tabindex="-1">
+        <div class="empty"><div class="empty-icon"></div><h3>Caricamento…</h3></div>
+      </main>
+    </div>
+
+    <nav class="bottom-nav" id="bottom-nav" aria-label="Navigazione mobile"></nav>
+  </div>
+
+  <div class="drawer" id="drawer" aria-hidden="true">
+    <div class="drawer-backdrop" data-action="close-drawer"></div>
+    <div class="drawer-panel"><div class="drawer-grip"></div><div class="drawer-grid" id="drawer-grid"></div></div>
+  </div>
+
+  <div id="modal-root"></div>
+  <div id="toast-root" aria-live="polite"></div>
+
+  <noscript>
+    <p style="padding:40px;color:#fff;font-family:sans-serif">Belvestats richiede JavaScript attivo.</p>
+  </noscript>
+
+  <!-- Nucleo -->
+  <script src="js/utils.js?v=1.0.0"></script>
+  <script src="js/storage.js?v=1.0.0"></script>
+  <script src="js/data.js?v=1.0.0"></script>
+  <script src="js/stats.js?v=1.0.0"></script>
+  <script src="js/ui.js?v=1.0.0"></script>
+  <script src="js/demo.js?v=1.0.0"></script>
+  <!-- Sezioni -->
+  <script src="js/views/dashboard.js?v=1.0.0"></script>
+  <script src="js/views/players.js?v=1.0.0"></script>
+  <script src="js/views/player.js?v=1.0.0"></script>
+  <script src="js/views/match-form.js?v=1.0.0"></script>
+  <script src="js/views/matches.js?v=1.0.0"></script>
+  <script src="js/views/rankings.js?v=1.0.0"></script>
+  <script src="js/views/seasons.js?v=1.0.0"></script>
+  <script src="js/views/halloffame.js?v=1.0.0"></script>
+  <script src="js/views/lineups.js?v=1.0.0"></script>
+  <script src="js/views/awards.js?v=1.0.0"></script>
+  <script src="js/views/guests.js?v=1.0.0"></script>
+  <script src="js/views/settings.js?v=1.0.0"></script>
+  <!-- Avvio -->
+  <script src="js/app.js?v=1.0.0"></script>
+</body>
+</html>
