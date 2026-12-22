@@ -303,6 +303,29 @@
 
     hasData() { return this.db.players.length > 0 || this.db.matches.length > 0; },
 
+    /* Su un dispositivo con dati locali controlla se su GitHub è stata
+       pubblicata una versione più recente e diversa (es. aggiornata da un
+       altro dispositivo). Restituisce {db, exportedAt} oppure null. */
+    async checkPublished() {
+      if (this.mode !== 'admin' || !location.protocol.startsWith('http')) return null;
+      try {
+        const res = await fetch(PUBLISHED_URL + '?t=' + Date.now(), { cache: 'no-store' });
+        if (!res.ok) return null;
+        const json = await res.json();
+        const exportedAt = json.exportedAt;
+        if (!exportedAt || !(Date.parse(exportedAt) > Date.parse(this.db.meta.updatedAt || 0))) return null;
+        const { db } = sanitize(migrate(json));
+        if (!db.players.length && !db.matches.length) return null;
+        const sig = d => JSON.stringify([
+          d.players.map(p => Object.assign({}, p, { photo: null, createdAt: null })),
+          d.matches, d.seasons, d.lineups, d.awards
+        ]);
+        const photos = d => d.players.filter(p => p.photo).length;
+        if (sig(db) === sig(this.db) && photos(db) <= photos(this.db)) return null;
+        return { db, exportedAt };
+      } catch (e) { return null; }
+    },
+
     save() {
       if (this.mode !== 'admin') return false;
       if (!lsOK) {

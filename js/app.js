@@ -110,6 +110,10 @@
     if (Store.loadError) {
       out.push(`<div class="banner banner-err">${UI.icon('alert')}<div class="banner-text">${U.esc(Store.loadError)}</div><a class="btn btn-sm" href="#/dati">Dati & Backup</a><button class="btn btn-sm btn-ghost" data-action="dismiss-error">Chiudi</button></div>`);
     }
+    const pub = Store.newerPublished;
+    if (pub && Store.mode === 'admin' && Store.prefs.get('dismissedPublished', '') !== pub.exportedAt) {
+      out.push(`<div class="banner banner-viewer">${UI.icon('download')}<div class="banner-text"><b>C'è una versione più recente dei dati.</b> Su GitHub sono stati pubblicati dati del ${U.fmtDateTime(pub.exportedAt)} (${pub.db.players.length} giocatori, ${pub.db.matches.length} partite), diversi da quelli salvati in questo browser.</div><button class="btn btn-sm btn-primary" data-action="load-published">Aggiorna questo dispositivo</button><button class="btn btn-sm btn-ghost" data-action="dismiss-published">Ignora</button></div>`);
+    }
     if (Store.mode === 'viewer') {
       out.push(`<div class="banner banner-viewer">${UI.icon('eye')}<div class="banner-text"><b>Modalità consultazione.</b> Stai vedendo i dati pubblicati${Store.publishedAt ? ' il ' + U.fmtDateTime(Store.publishedAt) : ''}. Sei l'amministratore?</div><button class="btn btn-sm" data-action="activate-admin">Gestisci da questo dispositivo</button></div>`);
     } else if (Store.db.matches.length > 0 && Store.db.settings.backupReminderDays > 0) {
@@ -195,6 +199,23 @@
       if (!ok) return;
       if (Store.activateAdmin()) { UI.toast('Modalità amministratore attiva su questo dispositivo.', 'ok'); App.refreshChrome(); App.refresh(); }
     },
+    'load-published': async () => {
+      const pub = Store.newerPublished;
+      if (!pub) return;
+      const ok = await UI.confirm({
+        title: 'Aggiornare con i dati pubblicati?',
+        message: `<p>I dati di questo browser (${Store.db.players.length} giocatori, ${Store.db.matches.length} partite) verranno sostituiti con quelli pubblicati (${pub.db.players.length} giocatori, ${pub.db.matches.length} partite).</p><p>Prima viene salvato un backup locale ripristinabile da <b>Dati & Backup</b>.</p>`,
+        confirmText: 'Aggiorna'
+      });
+      if (!ok) return;
+      if (Store.replace(pub.db, 'Prima dell\'aggiornamento dai dati pubblicati')) {
+        Store.newerPublished = null;
+        UI.toast('Dati aggiornati alla versione pubblicata.', 'ok');
+        App.refreshChrome();
+        App.refresh();
+      }
+    },
+    'dismiss-published': () => { if (Store.newerPublished) Store.prefs.set('dismissedPublished', Store.newerPublished.exportedAt); renderBanners(); },
     'award-new': el => BS.AwardForm.open({ playerId: el.dataset.player || '', matchId: el.dataset.match || '' })
   };
 
@@ -231,6 +252,7 @@
     renderChrome();
     renderBanners();
     render(true);
+    Store.checkPublished().then(pub => { if (pub) { Store.newerPublished = pub; renderBanners(); } });
     if (Store.warnings.length) {
       console.warn('[Belvestats] avvisi di validazione:', Store.warnings);
     }
