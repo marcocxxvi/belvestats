@@ -3,7 +3,7 @@
   "schemaVersion": 1,
   "meta": {
     "createdAt": "2026-12-11T14:13:24.365Z",
-    "updatedAt": "2026-12-22T11:35:34.384Z",
+    "updatedAt": "2026-12-24T12:36:28.760Z",
     "lastExportAt": "2026-12-11T14:42:33.364Z"
   },
   "settings": {
@@ -280,9 +280,106 @@
       "createdAt": "2026-12-11T14:32:37.213Z",
       "updatedAt": "2026-12-11T14:32:37.213Z",
       "demo": false
+    },
+    {
+      "id": "m_my1jpq6vvyoyr1",
+      "date": "2026-12-23",
+      "name": "PARTITONE NATALIZIO",
+      "notes": "giocato presso Calaparadiso",
+      "seasonId": null,
+      "format": 7,
+      "scoreA": 4,
+      "scoreB": 9,
+      "teamA": {
+        "name": "Squadra BIANCHI",
+        "ownGoals": 0,
+        "players": [
+          {
+            "kind": "p",
+            "id": "p_mxxfscuspwzjan",
+            "goals": 1
+          },
+          {
+            "kind": "p",
+            "id": "p_mxj2w9efxv1rdq",
+            "goals": 1
+          },
+          {
+            "kind": "p",
+            "id": "p_mxj2xkdjreis8r",
+            "goals": 0
+          },
+          {
+            "kind": "p",
+            "id": "p_mxyk1oejrc89ft",
+            "goals": 1
+          },
+          {
+            "kind": "p",
+            "id": "p_mxj2wmrqy357mn",
+            "goals": 1
+          },
+          {
+            "kind": "p",
+            "id": "p_mxj2zf10r35lz3",
+            "goals": 0
+          },
+          {
+            "kind": "p",
+            "id": "p_mxj2xztxddijb2",
+            "goals": 0
+          }
+        ]
+      },
+      "teamB": {
+        "name": "Squadra NERI",
+        "ownGoals": 0,
+        "players": [
+          {
+            "kind": "p",
+            "id": "p_mxj2ywdqu2k807",
+            "goals": 1
+          },
+          {
+            "kind": "p",
+            "id": "p_mxyjsgn5295zp1",
+            "goals": 3
+          },
+          {
+            "kind": "p",
+            "id": "p_mxj2yd46iu6nz2",
+            "goals": 1
+          },
+          {
+            "kind": "p",
+            "id": "p_mxyk9u7vg565a9",
+            "goals": 0
+          },
+          {
+            "kind": "p",
+            "id": "p_mxj2x38doxg4l5",
+            "goals": 1
+          },
+          {
+            "kind": "g",
+            "gid": "g_my1jn49giev1l3",
+            "name": "Mattia Andresini",
+            "goals": 1
+          },
+          {
+            "kind": "g",
+            "gid": "g_my1jn7rd8aomgo",
+            "name": "Angelo Tauro",
+            "goals": 2
+          }
+        ]
+      },
+      "createdAt": "2026-12-24T12:36:28.759Z",
+      "updatedAt": "2026-12-24T12:36:28.759Z",
+      "demo": false
     }
   ],
   "lineups": [],
   "awards": [],
-  "exportedAt": "2026-12-22T11:54:00.971Z"
+  "exportedAt": "2026-12-24T14:26:32.261Z"
 }
